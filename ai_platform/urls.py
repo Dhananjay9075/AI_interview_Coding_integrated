@@ -1,3 +1,4 @@
+
 # ai_platform/urls.py
 from django.contrib import admin
 from django.urls import path, include
@@ -21,6 +22,9 @@ urlpatterns = [
 
     #Companies
     path('api/companies/', include('companies.urls')),
+
+    # Domains
+    path("api/domains/", include("domains.urls")),
 
     # Jobs API
     path("api/jobs/", include("jobs.urls")),

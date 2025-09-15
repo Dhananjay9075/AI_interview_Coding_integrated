@@ -3,8 +3,8 @@ import os
 import json
 import logging
 import base64
-import cv2
-import numpy as np
+# import cv2
+# import numpy as np
 from datetime import datetime, timedelta
 from django.utils import timezone
 from django.http import JsonResponse, StreamingHttpResponse
@@ -877,115 +877,115 @@ def release_camera(request):
         logger.error(f"Error releasing camera: {e}")
         return JsonResponse({"error": str(e)}, status=500)
 
-# ID Verification endpoint (integrated from existing AI model)
-@csrf_exempt
-@require_POST
-def verify_id(request):
-    """Verify candidate ID using AI"""
-    try:
-        image_data = request.POST.get('image_data')
-        session_id = request.POST.get('session_id')
+# ID Verification endpoint (temporarily disabled due to missing mediapipe dependency)
+# @csrf_exempt
+# @require_POST
+# def verify_id(request):
+#     """Verify candidate ID using AI"""
+#     try:
+#         image_data = request.POST.get('image_data')
+#         session_id = request.POST.get('session_id')
         
-        if not all([image_data, session_id]):
-            return JsonResponse({
-                'error': 'Missing required data'
-            }, status=400)
+#         if not all([image_data, session_id]):
+#             return JsonResponse({
+#                 'error': 'Missing required data'
+#             }, status=400)
         
-        session = get_object_or_404(AIInterviewSession, id=session_id)
+#         session = get_object_or_404(AIInterviewSession, id=session_id)
         
-        # Decode base64 image
-        format, imgstr = image_data.split(';base64,')
-        ext = format.split('/')[-1]
-        img_file = ContentFile(
-            base64.b64decode(imgstr), 
-            name=f"id_{timezone.now().strftime('%Y%m%d%H%M%S')}.{ext}"
-        )
+#         # Decode base64 image
+#         format, imgstr = image_data.split(';base64,')
+#         ext = format.split('/')[-1]
+#         img_file = ContentFile(
+#             base64.b64decode(imgstr), 
+#             name=f"id_{timezone.now().strftime('%Y%m%d%H%M%S')}.{ext}"
+#         )
         
-        # Save image temporarily
-        tmp_path = f"/tmp/id_verification_{session_id}.{ext}"
-        with open(tmp_path, 'wb') as f:
-            f.write(img_file.read())
+#         # Save image temporarily
+#         tmp_path = f"/tmp/id_verification_{session_id}.{ext}"
+#         with open(tmp_path, 'wb') as f:
+#             f.write(img_file.read())
         
-        try:
-            # Read image with OpenCV
-            full_image = cv2.imread(tmp_path)
-            if full_image is None:
-                return JsonResponse({
-                    'error': 'Invalid image format'
-                }, status=400)
+#         try:
+#             # Read image with OpenCV
+#             full_image = cv2.imread(tmp_path)
+#             if full_image is None:
+#                 return JsonResponse({
+#                     'error': 'Invalid image format'
+#                 }, status=400)
             
-            # Detect faces using YOLO
-            results = detect_face_with_yolo(full_image)
-            boxes = results[0].boxes if results and hasattr(results[0], 'boxes') else []
-            num_faces_detected = len(boxes)
+#             # Detect faces using YOLO
+#             results = detect_face_with_yolo(full_image)
+#             boxes = results[0].boxes if results and hasattr(results[0], 'boxes') else []
+#             num_faces_detected = len(boxes)
             
-            if num_faces_detected != 2:
-                if num_faces_detected < 2:
-                    message = f"Verification failed. Only {num_faces_detected} face(s) detected. Please ensure both your live face and the face on your ID card are clearly visible."
-                else:
-                    message = f"Verification failed. {num_faces_detected} faces detected. Please ensure only you and your ID card are in the frame."
-                return JsonResponse({'error': message}, status=400)
+#             if num_faces_detected != 2:
+#                 if num_faces_detected < 2:
+#                     message = f"Verification failed. Only {num_faces_detected} face(s) detected. Please ensure both your live face and the face on your ID card are clearly visible."
+#                 else:
+#                     message = f"Verification failed. {num_faces_detected} faces detected. Please ensure only you and your ID card are in the frame."
+#                 return JsonResponse({'error': message}, status=400)
             
-            # Use Gemini for OCR
-            import google.generativeai as genai
-            gemini_api_key = "AIzaSyBXhqoQx3maTEJNdGH6xo3ULX1wL1LFPOc"
-            genai.configure(api_key=gemini_api_key)
-            model = genai.GenerativeModel('gemini-1.5-flash-latest')
+#             # Use Gemini for OCR
+#             import google.generativeai as genai
+#             gemini_api_key = "AIzaSyBXhqoQx3maTEJNdGH6xo3ULX1wL1LFPOc"
+#             genai.configure(api_key=gemini_api_key)
+#             model = genai.GenerativeModel('gemini-1.5-flash-latest')
             
-            with open(tmp_path, 'rb') as f:
-                image_bytes = f.read()
+#             with open(tmp_path, 'rb') as f:
+#                 image_bytes = f.read()
             
-            id_card_for_ocr = {'mime_type': 'image/jpeg', 'data': image_bytes}
-            prompt = ("You are an OCR expert. Extract the following from the provided image of an ID card: "
-                      "- Full Name\n- ID Number\n"
-                      "If a value cannot be extracted, state 'Not Found'. Do not add any warnings.\n"
-                      "Format:\nName: <value>\nID Number: <value>")
+#             id_card_for_ocr = {'mime_type': 'image/jpeg', 'data': image_bytes}
+#             prompt = ("You are an OCR expert. Extract the following from the provided image of an ID card: "
+#                       "- Full Name\n- ID Number\n"
+#                       "If a value cannot be extracted, state 'Not Found'. Do not add any warnings.\n"
+#                       "Format:\nName: <value>\nID Number: <value>")
             
-            response = model.generate_content([prompt, id_card_for_ocr])
-            text = response.text
+#             response = model.generate_content([prompt, id_card_for_ocr])
+#             text = response.text
             
-            # Parse extracted data
-            name_match = re.search(r"Name:\s*(.+)", text, re.IGNORECASE)
-            id_number_match = re.search(r"ID Number:\s*(.+)", text, re.IGNORECASE)
-            name = name_match.group(1).strip() if name_match else None
-            id_number = id_number_match.group(1).strip() if id_number_match else None
+#             # Parse extracted data
+#             name_match = re.search(r"Name:\s*(.+)", text, re.IGNORECASE)
+#             id_number_match = re.search(r"ID Number:\s*(.+)", text, re.IGNORECASE)
+#             name = name_match.group(1).strip() if name_match else None
+#             id_number = id_number_match.group(1).strip() if id_number_match else None
             
-            # Validate extracted data
-            invalid_phrases = ['not found', 'cannot be', 'unreadable', 'blurry', 'unavailable', 'missing']
-            name_verified = name and len(name.strip()) > 2 and not any(phrase in name.lower() for phrase in invalid_phrases)
+#             # Validate extracted data
+#             invalid_phrases = ['not found', 'cannot be', 'unreadable', 'blurry', 'unavailable', 'missing']
+#             name_verified = name and len(name.strip()) > 2 and not any(phrase in name.lower() for phrase in invalid_phrases)
             
-            if not name_verified:
-                return JsonResponse({
-                    'error': f"Could not reliably read the name from the ID card. Extracted: '{name}'. Please try again."
-                }, status=400)
+#             if not name_verified:
+#                 return JsonResponse({
+#                     'error': f"Could not reliably read the name from the ID card. Extracted: '{name}'. Please try again."
+#                 }, status=400)
             
-            # Check name match
-            candidate_name = session.ai_configuration.get('candidate_name', '')
-            if candidate_name.lower().split()[0] not in name.lower():
-                return JsonResponse({
-                    'error': f"Name on ID ('{name}') does not match the registered name ('{candidate_name}')."
-                }, status=400)
+#             # Check name match
+#             candidate_name = session.ai_configuration.get('candidate_name', '')
+#             if candidate_name.lower().split()[0] not in name.lower():
+#                 return JsonResponse({
+#                     'error': f"Name on ID ('{name}') does not match the registered name ('{candidate_name}')."
+#                 }, status=400)
             
-            # Update session
-            session.id_verification_status = 'Verified'
-            session.extracted_id_details = f"Name: {name}, ID: {id_number}"
-            session.save()
+#             # Update session
+#             session.id_verification_status = 'Verified'
+#             session.extracted_id_details = f"Name: {name}, ID: {id_number}"
+#             session.save()
             
-            return JsonResponse({
-                'status': 'success',
-                'message': 'Verification successful!'
-            })
+#             return JsonResponse({
+#                 'status': 'success',
+#                 'message': 'Verification successful!'
+#             })
             
-        finally:
-            # Clean up temporary file
-            if os.path.exists(tmp_path):
-                os.remove(tmp_path)
+#         finally:
+#             # Clean up temporary file
+#             if os.path.exists(tmp_path):
+#                 os.remove(tmp_path)
                 
-    except Exception as e:
-        logger.error(f"Error in ID verification: {e}")
-        return JsonResponse({
-            'error': f'An unexpected error occurred: {str(e)}'
-        }, status=500)
+#     except Exception as e:
+#         logger.error(f"Error in ID verification: {e}")
+#         return JsonResponse({
+#             'error': f'An unexpected error occurred: {str(e)}'
+#         }, status=500)
 
 # API Views for session management
 class AIInterviewSessionDetailView(generics.RetrieveUpdateDestroyAPIView):

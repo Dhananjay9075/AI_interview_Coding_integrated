@@ -19,6 +19,11 @@ Usage: python integrated_ai_interview_link_generator.py [candidate_name]
 import os
 import sys
 import django
+
+# Ensure Django is set up correctly
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'ai_platform.settings')
+django.setup()
+
 import uuid
 import base64
 import hmac
@@ -29,9 +34,7 @@ import time
 from datetime import datetime, timedelta
 import pytz
 
-# Setup Django
-os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'ai_platform.settings')
-django.setup()
+# Setup Django - Moved to the beginning for proper app loading
 
 from django.contrib.auth import get_user_model
 from django.utils import timezone
@@ -44,6 +47,7 @@ from interviews.models import Interview, InterviewSlot, InterviewSchedule
 from ai_interview.models import AIInterviewSession, AIInterviewQuestion, AIInterviewResponse, AIInterviewResult
 from ai_interview.services import ai_interview_service
 from ai_platform.interview_app.models import InterviewSession
+from domains.models import Domain
 
 User = get_user_model()
 
@@ -127,9 +131,6 @@ class IntegratedAIInterviewLinkGenerator:
                 company = Company.objects.create(
                     name="RSL Solutions",
                     description="Leading technology solutions provider",
-                    industry="Technology",
-                    website="https://rslsolutions.com",
-                    phone="+1-555-0123",
                     email="contact@rslsolutions.com"
                 )
                 self.print_success(f"Created company: {company.name}")
@@ -143,14 +144,21 @@ class IntegratedAIInterviewLinkGenerator:
     def create_job(self, company):
         """Create job if not exists"""
         try:
+            # Ensure the Domain object exists
+            domain, created = Domain.objects.get_or_create(name="Technology", defaults={'description': 'General technology domain'})
+            if created:
+                self.print_success(f"Created domain: {domain.name}")
+            else:
+                self.print_success(f"Domain already exists: {domain.name}")
+
             job = Job.objects.filter(job_title="Software Engineer").first()
             if not job:
                 job = Job.objects.create(
                     job_title="Software Engineer",
                     company_name=company.name,
                     tech_stack_details="Python, Django, React, JavaScript, SQL, AWS, Docker",
-                    domain="Technology",
-                    position_level="Mid-level",
+                    domain=domain,
+                    position_level="IC",
                     number_to_hire=1,
                     current_team_size_info="5-10 developers",
                     current_process="Technical interview with AI",

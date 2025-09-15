@@ -22,11 +22,11 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-
-    'corsheaders',
+    'django_filters',
 
     # third-party apps
     'rest_framework',
+    'drf_yasg',
     'rest_framework.authtoken',
 
     # your custom apps
@@ -42,6 +42,7 @@ INSTALLED_APPS = [
     'dashboard',
     'ai_interview',
     'ai_platform.interview_app.apps.InterviewAppConfig',
+    'domains.apps.DomainsConfig',
 ]
 
 # Django REST Framework settings

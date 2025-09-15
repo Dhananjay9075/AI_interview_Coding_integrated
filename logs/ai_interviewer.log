@@ -38272,3 +38272,262 @@ INFO 2025-08-28 15:42:36,665 basehttp 28468 1476 "GET /api/interviews/slots/?dat
 2025-08-28 15:42:36,665 - django.server - INFO - "GET /api/interviews/slots/?date=2025-08-28&status=available HTTP/1.1" 200 23579
 INFO 2025-08-28 15:42:38,120 basehttp 28468 15244 "GET /api/interviews/slots/ HTTP/1.1" 200 113774
 2025-08-28 15:42:38,120 - django.server - INFO - "GET /api/interviews/slots/ HTTP/1.1" 200 113774
+INFO 2025-09-01 13:23:42,678 autoreload 13756 18284 Watching for file changes with StatReloader
+WARNING 2025-09-01 13:25:06,698 log 13756 8812 Not Found: /
+2025-09-01 13:25:06,698 - django.request - WARNING - Not Found: /
+WARNING 2025-09-01 13:25:06,700 basehttp 13756 8812 "GET / HTTP/1.1" 404 4572
+2025-09-01 13:25:06,700 - django.server - WARNING - "GET / HTTP/1.1" 404 4572
+WARNING 2025-09-01 13:25:06,788 log 13756 8812 Not Found: /favicon.ico
+2025-09-01 13:25:06,788 - django.request - WARNING - Not Found: /favicon.ico
+WARNING 2025-09-01 13:25:06,791 basehttp 13756 8812 "GET /favicon.ico HTTP/1.1" 404 4623
+2025-09-01 13:25:06,791 - django.server - WARNING - "GET /favicon.ico HTTP/1.1" 404 4623
+WARNING 2025-09-01 13:26:34,964 log 13756 8812 Not Found: /accounts/login
+2025-09-01 13:26:34,964 - django.request - WARNING - Not Found: /accounts/login
+WARNING 2025-09-01 13:26:34,965 basehttp 13756 8812 "GET /accounts/login HTTP/1.1" 404 4632
+2025-09-01 13:26:34,965 - django.server - WARNING - "GET /accounts/login HTTP/1.1" 404 4632
+INFO 2025-09-01 13:42:21,537 autoreload 9628 12436 Watching for file changes with StatReloader
+WARNING 2025-09-01 13:43:34,029 log 9628 18772 Not Found: /
+2025-09-01 13:43:34,029 - django.request - WARNING - Not Found: /
+WARNING 2025-09-01 13:43:34,031 basehttp 9628 18772 "GET / HTTP/1.1" 404 4572
+2025-09-01 13:43:34,031 - django.server - WARNING - "GET / HTTP/1.1" 404 4572
+WARNING 2025-09-01 13:43:34,263 log 9628 18772 Not Found: /favicon.ico
+2025-09-01 13:43:34,263 - django.request - WARNING - Not Found: /favicon.ico
+WARNING 2025-09-01 13:43:34,281 basehttp 9628 18772 "GET /favicon.ico HTTP/1.1" 404 4623
+2025-09-01 13:43:34,281 - django.server - WARNING - "GET /favicon.ico HTTP/1.1" 404 4623
+INFO 2025-09-01 13:43:46,879 autoreload 8260 15600 Watching for file changes with StatReloader
+WARNING 2025-09-01 13:44:20,590 log 9628 20360 Not Found: /
+2025-09-01 13:44:20,590 - django.request - WARNING - Not Found: /
+WARNING 2025-09-01 13:44:20,593 basehttp 9628 20360 "GET / HTTP/1.1" 404 4572
+2025-09-01 13:44:20,593 - django.server - WARNING - "GET / HTTP/1.1" 404 4572
+WARNING 2025-09-01 13:44:20,850 log 9628 20360 Not Found: /favicon.ico
+2025-09-01 13:44:20,850 - django.request - WARNING - Not Found: /favicon.ico
+WARNING 2025-09-01 13:44:20,859 basehttp 9628 20360 "GET /favicon.ico HTTP/1.1" 404 4623
+2025-09-01 13:44:20,859 - django.server - WARNING - "GET /favicon.ico HTTP/1.1" 404 4623
+WARNING 2025-09-01 13:45:05,585 log 9628 15772 Not Found: /
+2025-09-01 13:45:05,585 - django.request - WARNING - Not Found: /
+WARNING 2025-09-01 13:45:05,586 basehttp 9628 15772 "GET / HTTP/1.1" 404 4572
+2025-09-01 13:45:05,586 - django.server - WARNING - "GET / HTTP/1.1" 404 4572
+WARNING 2025-09-01 13:45:05,951 log 9628 15772 Not Found: /favicon.ico
+2025-09-01 13:45:05,951 - django.request - WARNING - Not Found: /favicon.ico
+WARNING 2025-09-01 13:45:05,952 basehttp 9628 15772 "GET /favicon.ico HTTP/1.1" 404 4623
+2025-09-01 13:45:05,952 - django.server - WARNING - "GET /favicon.ico HTTP/1.1" 404 4623
+INFO 2025-09-01 13:55:41,874 logger 9628 15236 USER_ACTION: {"timestamp": "2025-09-01T08:25:41.874574+00:00", "user_id": null, "user_email": "unknown", "user_role": "unknown", "action": "user_login", "status": "FAILED", "ip_address": null, "details": {"errors": {"non_field_errors": ["Invalid email/username or password."]}, "attempted_data": {"email": "admin@example.com", "password": "[REDACTED]"}, "ip_address": "[REDACTED]"}}
+2025-09-01 13:55:41,874 - ai_interviewer - INFO - USER_ACTION: {"timestamp": "2025-09-01T08:25:41.874574+00:00", "user_id": null, "user_email": "unknown", "user_role": "unknown", "action": "user_login", "status": "FAILED", "ip_address": null, "details": {"errors": {"non_field_errors": ["Invalid email/username or password."]}, "attempted_data": {"email": "admin@example.com", "password": "[REDACTED]"}, "ip_address": "[REDACTED]"}}
+WARNING 2025-09-01 13:55:41,875 log 9628 15236 Bad Request: /api/auth/login/
+2025-09-01 13:55:41,875 - django.request - WARNING - Bad Request: /api/auth/login/
+WARNING 2025-09-01 13:55:41,877 basehttp 9628 15236 "POST /api/auth/login/ HTTP/1.1" 400 60
+2025-09-01 13:55:41,877 - django.server - WARNING - "POST /api/auth/login/ HTTP/1.1" 400 60
+INFO 2025-09-01 13:56:55,814 logger 9628 17420 SECURITY_EVENT: {"timestamp": "2025-09-01T08:26:55.814139+00:00", "event_type": "USER_LOGIN", "severity": "INFO", "user": {"user_id": 1, "user_email": "admin@rslsolution.com", "user_role": "ADMIN"}, "details": {"ip_address": "[REDACTED]"}}
+2025-09-01 13:56:55,814 - ai_interviewer - INFO - SECURITY_EVENT: {"timestamp": "2025-09-01T08:26:55.814139+00:00", "event_type": "USER_LOGIN", "severity": "INFO", "user": {"user_id": 1, "user_email": "admin@rslsolution.com", "user_role": "ADMIN"}, "details": {"ip_address": "[REDACTED]"}}
+INFO 2025-09-01 13:56:55,815 logger 9628 17420 USER_ACTION: {"timestamp": "2025-09-01T08:26:55.815299+00:00", "user_id": 1, "user_email": "admin@rslsolution.com", "user_role": "ADMIN", "action": "user_login", "status": "SUCCESS", "ip_address": null, "details": {"login_method": "email_password", "ip_address": "[REDACTED]", "user_agent": "python-requests/2.32.5", "token_created": "[REDACTED]"}}
+2025-09-01 13:56:55,815 - ai_interviewer - INFO - USER_ACTION: {"timestamp": "2025-09-01T08:26:55.815299+00:00", "user_id": 1, "user_email": "admin@rslsolution.com", "user_role": "ADMIN", "action": "user_login", "status": "SUCCESS", "ip_address": null, "details": {"login_method": "email_password", "ip_address": "[REDACTED]", "user_agent": "python-requests/2.32.5", "token_created": "[REDACTED]"}}
+INFO 2025-09-01 13:56:55,823 basehttp 9628 17420 "POST /api/auth/login/ HTTP/1.1" 200 171
+2025-09-01 13:56:55,823 - django.server - INFO - "POST /api/auth/login/ HTTP/1.1" 200 171
+WARNING 2025-09-01 15:12:08,620 log 9628 14652 Not Found: /api/domains/
+2025-09-01 15:12:08,620 - django.request - WARNING - Not Found: /api/domains/
+WARNING 2025-09-01 15:12:08,621 basehttp 9628 14652 "POST /api/domains/ HTTP/1.1" 404 6194
+2025-09-01 15:12:08,621 - django.server - WARNING - "POST /api/domains/ HTTP/1.1" 404 6194
+WARNING 2025-09-01 15:12:23,024 log 9628 4304 Not Found: /api/domains/
+2025-09-01 15:12:23,024 - django.request - WARNING - Not Found: /api/domains/
+WARNING 2025-09-01 15:12:23,025 basehttp 9628 4304 "GET /api/domains/ HTTP/1.1" 404 6193
+2025-09-01 15:12:23,025 - django.server - WARNING - "GET /api/domains/ HTTP/1.1" 404 6193
+WARNING 2025-09-01 15:14:53,217 log 9628 6884 Not Found: /api/domains/
+2025-09-01 15:14:53,217 - django.request - WARNING - Not Found: /api/domains/
+WARNING 2025-09-01 15:14:53,218 basehttp 9628 6884 "GET /api/domains/ HTTP/1.1" 404 6193
+2025-09-01 15:14:53,218 - django.server - WARNING - "GET /api/domains/ HTTP/1.1" 404 6193
+INFO 2025-09-01 15:15:07,859 autoreload 9628 12436 C:\Users\ADMIN\AI_interview\aiinterviewerbackend\ai_platform\urls.py changed, reloading.
+2025-09-01 15:15:07,859 - django.utils.autoreload - INFO - C:\Users\ADMIN\AI_interview\aiinterviewerbackend\ai_platform\urls.py changed, reloading.
+INFO 2025-09-01 15:15:11,262 autoreload 11908 18660 Watching for file changes with StatReloader
+INFO 2025-09-01 15:16:05,283 autoreload 12908 10068 Watching for file changes with StatReloader
+INFO 2025-09-01 15:16:53,849 autoreload 14552 15976 Watching for file changes with StatReloader
+INFO 2025-09-01 15:17:16,610 autoreload 14552 15976 C:\Users\ADMIN\AI_interview\aiinterviewerbackend\domains\urls.py changed, reloading.
+2025-09-01 15:17:16,610 - django.utils.autoreload - INFO - C:\Users\ADMIN\AI_interview\aiinterviewerbackend\domains\urls.py changed, reloading.
+INFO 2025-09-01 15:17:17,720 autoreload 8972 10292 Watching for file changes with StatReloader
+INFO 2025-09-01 15:17:41,603 autoreload 8972 10292 C:\Users\ADMIN\AI_interview\aiinterviewerbackend\domains\urls.py changed, reloading.
+2025-09-01 15:17:41,603 - django.utils.autoreload - INFO - C:\Users\ADMIN\AI_interview\aiinterviewerbackend\domains\urls.py changed, reloading.
+INFO 2025-09-01 15:17:42,718 autoreload 19104 13720 Watching for file changes with StatReloader
+INFO 2025-09-01 15:21:26,705 autoreload 17996 9768 Watching for file changes with StatReloader
+WARNING 2025-09-01 15:21:48,034 log 17996 13172 Not Found: /
+2025-09-01 15:21:48,034 - django.request - WARNING - Not Found: /
+WARNING 2025-09-01 15:21:48,036 basehttp 17996 13172 "GET / HTTP/1.1" 404 4727
+2025-09-01 15:21:48,036 - django.server - WARNING - "GET / HTTP/1.1" 404 4727
+WARNING 2025-09-01 15:21:48,286 log 17996 13172 Not Found: /favicon.ico
+2025-09-01 15:21:48,286 - django.request - WARNING - Not Found: /favicon.ico
+WARNING 2025-09-01 15:21:48,310 basehttp 17996 13172 "GET /favicon.ico HTTP/1.1" 404 4778
+2025-09-01 15:21:48,310 - django.server - WARNING - "GET /favicon.ico HTTP/1.1" 404 4778
+INFO 2025-09-01 15:21:50,070 autoreload 17996 9768 C:\Users\ADMIN\AI_interview\aiinterviewerbackend\domains\serializers.py changed, reloading.
+2025-09-01 15:21:50,070 - django.utils.autoreload - INFO - C:\Users\ADMIN\AI_interview\aiinterviewerbackend\domains\serializers.py changed, reloading.
+INFO 2025-09-01 15:21:52,357 autoreload 17824 14600 Watching for file changes with StatReloader
+WARNING 2025-09-01 15:22:13,807 log 17824 16336 Not Found: /accounts/login/
+2025-09-01 15:22:13,807 - django.request - WARNING - Not Found: /accounts/login/
+WARNING 2025-09-01 15:22:13,808 basehttp 17824 16336 "GET /accounts/login/ HTTP/1.1" 404 4790
+2025-09-01 15:22:13,808 - django.server - WARNING - "GET /accounts/login/ HTTP/1.1" 404 4790
+INFO 2025-09-01 15:24:40,756 basehttp 17824 16336 "GET /admin HTTP/1.1" 301 0
+2025-09-01 15:24:40,756 - django.server - INFO - "GET /admin HTTP/1.1" 301 0
+INFO 2025-09-01 15:24:40,886 basehttp 17824 13404 "GET /admin/ HTTP/1.1" 302 0
+2025-09-01 15:24:40,886 - django.server - INFO - "GET /admin/ HTTP/1.1" 302 0
+INFO 2025-09-01 15:24:41,054 basehttp 17824 13404 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4164
+2025-09-01 15:24:41,054 - django.server - INFO - "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4164
+INFO 2025-09-01 15:24:41,089 basehttp 17824 1416 "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2804
+INFO 2025-09-01 15:24:41,090 basehttp 17824 2720 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+INFO 2025-09-01 15:24:41,090 basehttp 17824 13404 "GET /static/admin/css/base.css HTTP/1.1" 200 22092
+2025-09-01 15:24:41,089 - django.server - INFO - "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2804
+INFO 2025-09-01 15:24:41,091 basehttp 17824 19248 "GET /static/admin/css/login.css HTTP/1.1" 200 951
+2025-09-01 15:24:41,090 - django.server - INFO - "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+2025-09-01 15:24:41,090 - django.server - INFO - "GET /static/admin/css/base.css HTTP/1.1" 200 22092
+2025-09-01 15:24:41,091 - django.server - INFO - "GET /static/admin/css/login.css HTTP/1.1" 200 951
+INFO 2025-09-01 15:24:41,097 basehttp 17824 15120 "GET /static/admin/css/responsive.css HTTP/1.1" 200 17972
+2025-09-01 15:24:41,097 - django.server - INFO - "GET /static/admin/css/responsive.css HTTP/1.1" 200 17972
+INFO 2025-09-01 15:24:41,121 basehttp 17824 14084 "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+2025-09-01 15:24:41,121 - django.server - INFO - "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+INFO 2025-09-01 15:24:41,142 basehttp 17824 15120 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+2025-09-01 15:24:41,142 - django.server - INFO - "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+WARNING 2025-09-01 15:24:52,806 log 17824 15120 Not Found: /
+2025-09-01 15:24:52,806 - django.request - WARNING - Not Found: /
+WARNING 2025-09-01 15:24:52,807 basehttp 17824 15120 "GET / HTTP/1.1" 404 4727
+2025-09-01 15:24:52,807 - django.server - WARNING - "GET / HTTP/1.1" 404 4727
+WARNING 2025-09-01 15:25:06,535 log 17824 15120 Not Found: /api/auth
+2025-09-01 15:25:06,535 - django.request - WARNING - Not Found: /api/auth
+WARNING 2025-09-01 15:25:06,536 basehttp 17824 15120 "GET /api/auth HTTP/1.1" 404 6336
+2025-09-01 15:25:06,536 - django.server - WARNING - "GET /api/auth HTTP/1.1" 404 6336
+WARNING 2025-09-01 15:25:14,047 log 17824 15120 Not Found: /api/auth/
+2025-09-01 15:25:14,047 - django.request - WARNING - Not Found: /api/auth/
+WARNING 2025-09-01 15:25:14,049 basehttp 17824 15120 "GET /api/auth/ HTTP/1.1" 404 7515
+2025-09-01 15:25:14,049 - django.server - WARNING - "GET /api/auth/ HTTP/1.1" 404 7515
+WARNING 2025-09-01 15:25:28,045 log 17824 15120 Unauthorized: /api/companies/
+2025-09-01 15:25:28,045 - django.request - WARNING - Unauthorized: /api/companies/
+WARNING 2025-09-01 15:25:28,045 basehttp 17824 15120 "GET /api/companies/ HTTP/1.1" 401 9977
+2025-09-01 15:25:28,045 - django.server - WARNING - "GET /api/companies/ HTTP/1.1" 401 9977
+INFO 2025-09-01 15:25:28,076 basehttp 17824 13404 "GET /static/rest_framework/css/prettify.css HTTP/1.1" 200 817
+INFO 2025-09-01 15:25:28,077 basehttp 17824 19248 "GET /static/rest_framework/css/default.css HTTP/1.1" 200 1152
+2025-09-01 15:25:28,076 - django.server - INFO - "GET /static/rest_framework/css/prettify.css HTTP/1.1" 200 817
+INFO 2025-09-01 15:25:28,078 basehttp 17824 14084 "GET /static/rest_framework/css/bootstrap-tweaks.css HTTP/1.1" 200 3426
+2025-09-01 15:25:28,077 - django.server - INFO - "GET /static/rest_framework/css/default.css HTTP/1.1" 200 1152
+2025-09-01 15:25:28,078 - django.server - INFO - "GET /static/rest_framework/css/bootstrap-tweaks.css HTTP/1.1" 200 3426
+INFO 2025-09-01 15:25:28,099 basehttp 17824 15120 "GET /static/rest_framework/css/bootstrap.min.css HTTP/1.1" 200 121457
+2025-09-01 15:25:28,099 - django.server - INFO - "GET /static/rest_framework/css/bootstrap.min.css HTTP/1.1" 200 121457
+INFO 2025-09-01 15:25:28,109 basehttp 17824 1416 "GET /static/rest_framework/js/ajax-form.js HTTP/1.1" 200 3796
+2025-09-01 15:25:28,109 - django.server - INFO - "GET /static/rest_framework/js/ajax-form.js HTTP/1.1" 200 3796
+INFO 2025-09-01 15:25:28,132 basehttp 17824 13404 "GET /static/rest_framework/js/csrf.js HTTP/1.1" 200 1793
+2025-09-01 15:25:28,132 - django.server - INFO - "GET /static/rest_framework/js/csrf.js HTTP/1.1" 200 1793
+INFO 2025-09-01 15:25:28,134 basehttp 17824 1416 "GET /static/rest_framework/js/load-ajax-form.js HTTP/1.1" 200 59
+2025-09-01 15:25:28,134 - django.server - INFO - "GET /static/rest_framework/js/load-ajax-form.js HTTP/1.1" 200 59
+INFO 2025-09-01 15:25:28,143 basehttp 17824 15120 "GET /static/rest_framework/js/default.js HTTP/1.1" 200 1268
+2025-09-01 15:25:28,143 - django.server - INFO - "GET /static/rest_framework/js/default.js HTTP/1.1" 200 1268
+INFO 2025-09-01 15:25:28,149 basehttp 17824 13404 "GET /static/rest_framework/img/grid.png HTTP/1.1" 200 1458
+2025-09-01 15:25:28,149 - django.server - INFO - "GET /static/rest_framework/img/grid.png HTTP/1.1" 200 1458
+INFO 2025-09-01 15:25:28,165 basehttp 17824 14084 "GET /static/rest_framework/js/prettify-min.js HTTP/1.1" 200 13632
+2025-09-01 15:25:28,165 - django.server - INFO - "GET /static/rest_framework/js/prettify-min.js HTTP/1.1" 200 13632
+INFO 2025-09-01 15:25:28,171 basehttp 17824 19248 "GET /static/rest_framework/js/bootstrap.min.js HTTP/1.1" 200 39680
+2025-09-01 15:25:28,171 - django.server - INFO - "GET /static/rest_framework/js/bootstrap.min.js HTTP/1.1" 200 39680
+INFO 2025-09-01 15:25:28,177 basehttp 17824 2720 "GET /static/rest_framework/js/jquery-3.7.1.min.js HTTP/1.1" 200 87533
+2025-09-01 15:25:28,177 - django.server - INFO - "GET /static/rest_framework/js/jquery-3.7.1.min.js HTTP/1.1" 200 87533
+WARNING 2025-09-01 15:25:34,479 log 17824 2720 Not Found: /
+2025-09-01 15:25:34,479 - django.request - WARNING - Not Found: /
+WARNING 2025-09-01 15:25:34,480 basehttp 17824 2720 "GET / HTTP/1.1" 404 4727
+2025-09-01 15:25:34,480 - django.server - WARNING - "GET / HTTP/1.1" 404 4727
+WARNING 2025-09-01 15:25:41,074 log 17824 2720 Not Found: /
+2025-09-01 15:25:41,074 - django.request - WARNING - Not Found: /
+WARNING 2025-09-01 15:25:41,075 basehttp 17824 2720 "GET / HTTP/1.1" 404 4727
+2025-09-01 15:25:41,075 - django.server - WARNING - "GET / HTTP/1.1" 404 4727
+INFO 2025-09-01 15:26:00,939 basehttp 17824 2720 "GET /interview_app HTTP/1.1" 301 0
+2025-09-01 15:26:00,939 - django.server - INFO - "GET /interview_app HTTP/1.1" 301 0
+INFO 2025-09-01 15:26:00,946 basehttp 17824 19248 "GET /interview_app/ HTTP/1.1" 200 3743
+2025-09-01 15:26:00,946 - django.server - INFO - "GET /interview_app/ HTTP/1.1" 200 3743
+WARNING 2025-09-01 15:26:11,109 log 17824 19248 Not Found: /
+2025-09-01 15:26:11,109 - django.request - WARNING - Not Found: /
+WARNING 2025-09-01 15:26:11,110 basehttp 17824 19248 "GET / HTTP/1.1" 404 4727
+2025-09-01 15:26:11,110 - django.server - WARNING - "GET / HTTP/1.1" 404 4727
+INFO 2025-09-01 15:27:16,547 basehttp 17824 19248 "GET /admin/ HTTP/1.1" 302 0
+2025-09-01 15:27:16,547 - django.server - INFO - "GET /admin/ HTTP/1.1" 302 0
+INFO 2025-09-01 15:27:16,557 basehttp 17824 19248 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4164
+2025-09-01 15:27:16,557 - django.server - INFO - "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4164
+INFO 2025-09-01 15:28:05,822 basehttp 17824 19248 "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4337
+2025-09-01 15:28:05,822 - django.server - INFO - "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4337
+INFO 2025-09-01 15:28:28,954 basehttp 17824 19248 "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4337
+2025-09-01 15:28:28,954 - django.server - INFO - "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4337
+WARNING 2025-09-01 15:28:42,241 log 17824 19248 Not Found: /
+2025-09-01 15:28:42,241 - django.request - WARNING - Not Found: /
+WARNING 2025-09-01 15:28:42,241 basehttp 17824 19248 "GET / HTTP/1.1" 404 4727
+2025-09-01 15:28:42,241 - django.server - WARNING - "GET / HTTP/1.1" 404 4727
+WARNING 2025-09-01 15:29:12,958 log 17824 19248 Not Found: /api/ai-interview
+2025-09-01 15:29:12,958 - django.request - WARNING - Not Found: /api/ai-interview
+WARNING 2025-09-01 15:29:12,959 basehttp 17824 19248 "GET /api/ai-interview HTTP/1.1" 404 6360
+2025-09-01 15:29:12,959 - django.server - WARNING - "GET /api/ai-interview HTTP/1.1" 404 6360
+WARNING 2025-09-01 15:29:21,324 log 17824 19248 Not Found: /api/ai-interviews
+2025-09-01 15:29:21,324 - django.request - WARNING - Not Found: /api/ai-interviews
+WARNING 2025-09-01 15:29:21,326 basehttp 17824 19248 "GET /api/ai-interviews HTTP/1.1" 404 6363
+2025-09-01 15:29:21,326 - django.server - WARNING - "GET /api/ai-interviews HTTP/1.1" 404 6363
+WARNING 2025-09-01 15:29:32,006 log 17824 19248 Not Found: /api/ai-interview/
+2025-09-01 15:29:32,006 - django.request - WARNING - Not Found: /api/ai-interview/
+WARNING 2025-09-01 15:29:32,007 basehttp 17824 19248 "GET /api/ai-interview/ HTTP/1.1" 404 10453
+2025-09-01 15:29:32,007 - django.server - WARNING - "GET /api/ai-interview/ HTTP/1.1" 404 10453
+INFO 2025-09-01 15:31:37,915 autoreload 19104 13720 C:\Users\ADMIN\AI_interview\aiinterviewerbackend\ai_platform\settings.py changed, reloading.
+2025-09-01 15:31:37,915 - django.utils.autoreload - INFO - C:\Users\ADMIN\AI_interview\aiinterviewerbackend\ai_platform\settings.py changed, reloading.
+INFO 2025-09-01 15:31:37,992 autoreload 11908 18660 C:\Users\ADMIN\AI_interview\aiinterviewerbackend\ai_platform\settings.py changed, reloading.
+2025-09-01 15:31:37,992 - django.utils.autoreload - INFO - C:\Users\ADMIN\AI_interview\aiinterviewerbackend\ai_platform\settings.py changed, reloading.
+INFO 2025-09-01 15:31:38,820 autoreload 20456 2800 Watching for file changes with StatReloader
+INFO 2025-09-01 15:31:38,874 autoreload 19884 18988 Watching for file changes with StatReloader
+INFO 2025-09-01 15:38:42,806 autoreload 1740 14032 Watching for file changes with StatReloader
+INFO 2025-09-01 15:39:01,487 autoreload 1740 14032 C:\Users\ADMIN\AI_interview\aiinterviewerbackend\ai_platform\settings.py changed, reloading.
+INFO 2025-09-01 15:39:02,121 autoreload 19884 18988 C:\Users\ADMIN\AI_interview\aiinterviewerbackend\ai_platform\settings.py changed, reloading.
+INFO 2025-09-01 15:39:02,145 autoreload 20456 2800 C:\Users\ADMIN\AI_interview\aiinterviewerbackend\ai_platform\settings.py changed, reloading.
+INFO 2025-09-01 15:39:02,270 autoreload 18204 11496 Watching for file changes with StatReloader
+INFO 2025-09-01 15:39:03,075 autoreload 12296 18592 Watching for file changes with StatReloader
+INFO 2025-09-01 15:39:03,103 autoreload 12568 19768 Watching for file changes with StatReloader
+INFO 2025-09-01 15:42:22,093 autoreload 3492 6572 Watching for file changes with StatReloader
+INFO 2025-09-01 15:43:41,934 autoreload 5876 13408 Watching for file changes with StatReloader
+INFO 2025-09-01 15:47:54,186 autoreload 15140 10876 Watching for file changes with StatReloader
+WARNING 2025-09-01 15:48:16,131 log 15140 5676 Not Found: /
+2025-09-01 15:48:16,131 - django.request - WARNING - Not Found: /
+WARNING 2025-09-01 15:48:16,133 basehttp 15140 5676 "GET / HTTP/1.1" 404 4727
+2025-09-01 15:48:16,133 - django.server - WARNING - "GET / HTTP/1.1" 404 4727
+INFO 2025-09-01 15:50:12,274 autoreload 15156 1616 Watching for file changes with StatReloader
+WARNING 2025-09-01 15:50:57,304 log 15156 2816 Not Found: /
+2025-09-01 15:50:57,304 - django.request - WARNING - Not Found: /
+WARNING 2025-09-01 15:50:57,306 basehttp 15156 2816 "GET / HTTP/1.1" 404 4727
+2025-09-01 15:50:57,306 - django.server - WARNING - "GET / HTTP/1.1" 404 4727
+INFO 2025-09-01 15:51:12,065 basehttp 15156 2816 "GET /interview_app/ HTTP/1.1" 200 3743
+2025-09-01 15:51:12,065 - django.server - INFO - "GET /interview_app/ HTTP/1.1" 200 3743
+WARNING 2025-09-01 15:52:21,802 log 15156 2816 Not Found: /hiring_agency/
+2025-09-01 15:52:21,802 - django.request - WARNING - Not Found: /hiring_agency/
+WARNING 2025-09-01 15:52:21,803 basehttp 15156 2816 "GET /hiring_agency/ HTTP/1.1" 404 4787
+2025-09-01 15:52:21,803 - django.server - WARNING - "GET /hiring_agency/ HTTP/1.1" 404 4787
+INFO 2025-09-01 15:52:45,467 basehttp 15156 2816 "GET /interview_app/ HTTP/1.1" 200 3743
+2025-09-01 15:52:45,467 - django.server - INFO - "GET /interview_app/ HTTP/1.1" 200 3743
+INFO 2025-09-01 15:58:52,304 autoreload 7260 4112 Watching for file changes with StatReloader
+INFO 2025-09-01 16:04:23,752 autoreload 7856 10968 Watching for file changes with StatReloader
+INFO 2025-09-01 16:14:24,308 autoreload 12296 18592 C:\Users\ADMIN\AI_interview\aiinterviewerbackend\ai_platform\settings.py changed, reloading.
+INFO 2025-09-01 16:14:24,311 autoreload 3492 6572 C:\Users\ADMIN\AI_interview\aiinterviewerbackend\ai_platform\settings.py changed, reloading.
+INFO 2025-09-01 16:14:24,312 autoreload 18204 11496 C:\Users\ADMIN\AI_interview\aiinterviewerbackend\ai_platform\settings.py changed, reloading.
+INFO 2025-09-01 16:14:24,335 autoreload 12568 19768 C:\Users\ADMIN\AI_interview\aiinterviewerbackend\ai_platform\settings.py changed, reloading.
+INFO 2025-09-01 16:14:25,900 autoreload 2888 9824 Watching for file changes with StatReloader
+INFO 2025-09-01 16:14:25,908 autoreload 7332 13740 Watching for file changes with StatReloader
+INFO 2025-09-01 16:14:25,908 autoreload 3664 8808 Watching for file changes with StatReloader
+INFO 2025-09-01 16:14:25,934 autoreload 2992 7912 Watching for file changes with StatReloader
+INFO 2025-09-01 16:21:27,355 autoreload 12112 14724 Watching for file changes with StatReloader
+INFO 2025-09-01 16:27:12,425 autoreload 2992 7912 C:\Users\ADMIN\AI_interview\aiinterviewerbackend\ai_platform\settings.py changed, reloading.
+INFO 2025-09-01 16:27:12,431 autoreload 7332 13740 C:\Users\ADMIN\AI_interview\aiinterviewerbackend\ai_platform\settings.py changed, reloading.
+INFO 2025-09-01 16:27:12,435 autoreload 3664 8808 C:\Users\ADMIN\AI_interview\aiinterviewerbackend\ai_platform\settings.py changed, reloading.
+INFO 2025-09-01 16:27:12,443 autoreload 2888 9824 C:\Users\ADMIN\AI_interview\aiinterviewerbackend\ai_platform\settings.py changed, reloading.
+INFO 2025-09-01 16:27:13,824 autoreload 19872 20024 Watching for file changes with StatReloader
+INFO 2025-09-01 16:27:13,833 autoreload 19888 16888 Watching for file changes with StatReloader
+INFO 2025-09-01 16:27:13,840 autoreload 16012 10556 Watching for file changes with StatReloader
+INFO 2025-09-01 16:27:13,841 autoreload 17788 7656 Watching for file changes with StatReloader
+INFO 2025-09-01 16:27:46,858 autoreload 17788 7656 C:\Users\ADMIN\AI_interview\aiinterviewerbackend\ai_platform\settings.py changed, reloading.
+INFO 2025-09-01 16:27:46,870 autoreload 19888 16888 C:\Users\ADMIN\AI_interview\aiinterviewerbackend\ai_platform\settings.py changed, reloading.
+INFO 2025-09-01 16:27:46,874 autoreload 16012 10556 C:\Users\ADMIN\AI_interview\aiinterviewerbackend\ai_platform\settings.py changed, reloading.
+INFO 2025-09-01 16:27:47,002 autoreload 19872 20024 C:\Users\ADMIN\AI_interview\aiinterviewerbackend\ai_platform\settings.py changed, reloading.
+INFO 2025-09-01 16:27:48,087 autoreload 10232 9868 Watching for file changes with StatReloader
+INFO 2025-09-01 16:27:48,091 autoreload 4076 5516 Watching for file changes with StatReloader
+INFO 2025-09-01 16:27:48,094 autoreload 12324 18380 Watching for file changes with StatReloader
+INFO 2025-09-01 16:27:48,137 autoreload 8824 15904 Watching for file changes with StatReloader
+INFO 2025-09-01 16:37:06,455 autoreload 12324 18380 C:\Users\ADMIN\AI_interview\aiinterviewerbackend\ai_platform\settings.py changed, reloading.
+INFO 2025-09-01 16:37:06,460 autoreload 10232 9868 C:\Users\ADMIN\AI_interview\aiinterviewerbackend\ai_platform\settings.py changed, reloading.
+INFO 2025-09-01 16:37:06,464 autoreload 8824 15904 C:\Users\ADMIN\AI_interview\aiinterviewerbackend\ai_platform\settings.py changed, reloading.
+INFO 2025-09-01 16:37:06,490 autoreload 4076 5516 C:\Users\ADMIN\AI_interview\aiinterviewerbackend\ai_platform\settings.py changed, reloading.
+INFO 2025-09-01 16:37:07,733 autoreload 16908 19896 Watching for file changes with StatReloader
+INFO 2025-09-01 16:37:07,736 autoreload 10736 7316 Watching for file changes with StatReloader
+INFO 2025-09-01 16:37:07,738 autoreload 2812 4616 Watching for file changes with StatReloader
+INFO 2025-09-01 16:37:07,740 autoreload 18964 15368 Watching for file changes with StatReloader
+INFO 2025-09-01 17:46:16,166 autoreload 2556 9828 Watching for file changes with StatReloader
